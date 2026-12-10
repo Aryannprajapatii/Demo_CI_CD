@@ -9,6 +9,9 @@ describe("test for sum fnx",()=>{
      test("adds 5+(-2) equal to 3",()=>{
         expect(sum(5,-2)).toBe(3);
      });
+     test("adds 5+20 equal to 25",()=>{
+        expect(sum(5,20)).toBe(25);
+     });
 })
 
 
